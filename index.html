@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <!-- Add Google Fonts in <head> -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+        scroll-behavior: smooth;
+      }
+      .hero-bg {
+        background: url("https://via.placeholder.com/1920x1080") center/cover
+          no-repeat;
+      }
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 48;
+        font-size: 1.5rem; /* Adjust size */
+        display: inline-block;
+        vertical-align: middle;
+      }
+    </style>
+  </head>
+
+  <body class="bg-gray-50 text-gray-800">
+    <!-- NAVBAR -->
+    <nav
+      class="fixed top-0 left-0 w-full bg-white/90 backdrop-blur-md shadow z-50"
+    >
+      <div
+        class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <h1 class="text-2xl font-bold">Gian Marie</h1>
+        <div class="space-x-6 hidden md:flex">
+          <a href="#home" class="hover:text-blue-600">Home</a>
+          <a href="#about" class="hover:text-blue-600">About</a>
+          <a href="#skills" class="hover:text-blue-600">Skills</a>
+          <a href="#projects" class="hover:text-blue-600">Projects</a>
+          <a href="#contact" class="hover:text-blue-600">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section
+      id="home"
+      class="hero-bg h-screen flex items-center justify-center relative"
+      style="background: url('gianpadin.jpg') center/cover no-repeat"
+    >
+      <div class="absolute inset-0 bg-black/50"></div>
+      <div class="relative text-center text-white px-6">
+        <h1 class="text-4xl md:text-6xl font-bold mb-4">
+          Hi, I'm <span class="text-blue-400">Gian Marie </span>
+        </h1>
+        <p class="text-lg md:text-xl max-w-2xl mx-auto mb-6">
+          Just a student navigating life, learning new things every day, and
+          exploring my passions.
+        </p>
+        <div class="flex justify-center gap-4">
+          <a
+            href="#projects"
+            class="px-6 py-3 bg-blue-600 hover:bg-blue-700 rounded-lg shadow-lg transition"
+            >View My Work</a
+          >
+          <a
+            href="#contact"
+            class="px-6 py-3 border border-white hover:bg-white hover:text-black rounded-lg transition"
+            >Contact Me</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-20 bg-white">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl font-bold mb-16 text-center">About Me</h2>
+
+        <!-- Personal Info & Photo -->
+        <div
+          class="bg-gray-50 p-8 rounded-2xl shadow-lg mb-16 flex flex-col md:flex-row items-center gap-10"
+        >
+          <img
+            src="gian2.jpg"
+            alt="Profile Picture"
+            class="w-40 h-40 rounded-full shadow-xl object-cover"
+          />
+          <div class="flex-1">
+            <h3 class="text-2xl font-semibold mb-4">Personal Info</h3>
+            <ul
+              class="grid grid-cols-1 md:grid-cols-2 gap-4 text-gray-700 text-lg"
+            >
+              <li><strong>Age:</strong> 19</li>
+              <li><strong>Birthday:</strong> October 30, 2006</li>
+              <li>
+                <strong>Hobbies:</strong> Chess, Scrabbles, Playing Online Games
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- EDUCATION TIMELINE -->
+        <div class="mb-16">
+          <h3 class="text-2xl font-semibold mb-10 text-center">
+            Educational Background
+          </h3>
+          <div class="relative border-l-2 border-blue-600 pl-8 space-y-12">
+            <!-- Elementary -->
+            <div class="relative">
+              <h4 class="text-lg font-semibold">Elementary School</h4>
+              <p class="text-gray-700">
+                Timoteo Policarpio Elementary School (2012-2018)
+              </p>
+            </div>
+
+            <!-- Secondary -->
+            <div class="relative">
+              <h4 class="text-lg font-semibold">Secondary School</h4>
+              <ul class="text-gray-700 list-disc list-inside ml-4 mt-1">
+                <li>San Jose del Monte National High School (2018-2019)</li>
+                <li>Norzagaray National High School (2019-2021)</li>
+                <li>Santo Cristo National High School (2021-2024)</li>
+              </ul>
+            </div>
+
+            <!-- Tertiary -->
+            <div class="relative">
+              <h4 class="text-lg font-semibold">Tertiary Education</h4>
+              <p class="text-gray-700">
+                Currently pursuing a Bachelor's degree in Computer Science at
+                Norzagaray College (2024–Present)
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Achievements / Awards -->
+        <div class="bg-gray-50 p-8 rounded-2xl shadow-lg">
+          <h3 class="text-2xl font-semibold mb-8 text-center">
+            Achievements & Recognition
+          </h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-gray-700">
+            <!-- Achievement Item -->
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-blue-600 w-6 h-6"
+                >emoji_events</span
+              >
+              <span
+                >Outstanding Award in High School (Santo Cristo National High
+                School)</span
+              >
+            </div>
+
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-blue-600 w-6 h-6"
+                >description</span
+              >
+              <span>NC2 Certification in Computer Systems Servicing (CSS)</span>
+            </div>
+
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-blue-600 w-6 h-6"
+                >school</span
+              >
+              <span>Dean's List 1st semester (2024-2025)</span>
+            </div>
+
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-blue-600 w-6 h-6"
+                >school</span
+              >
+              <span>Dean's List 2nd semester (2024-2025)</span>
+            </div>
+
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-blue-600 w-6 h-6"
+                >military_tech</span
+              >
+              <span
+                >Norzagaray College Foundation Week MLBB Champion (2025)</span
+              >
+            </div>
+
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-blue-600 w-6 h-6"
+                >military_tech</span
+              >
+              <span
+                >Norzagaray College Foundation Week Chess Silver Medalist
+                (2025)</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="py-20 bg-gray-100">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl font-bold mb-10 text-center">Skills & Tools</h2>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <!-- Programming / Tech Skills -->
+          <div class="p-6 bg-white shadow rounded-lg text-center">
+            <img
+              src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"
+              class="w-12 h-12 mx-auto mb-2"
+            />
+            HTML
+          </div>
+          <div class="p-6 bg-white shadow rounded-lg text-center">
+            <img
+              src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg"
+              class="w-12 h-12 mx-auto mb-2"
+            />
+            CSS
+          </div>
+          <div class="p-6 bg-white shadow rounded-lg text-center">
+            <img
+              src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
+              class="w-12 h-12 mx-auto mb-2"
+            />
+            JavaScript
+          </div>
+          <div class="p-6 bg-white shadow rounded-lg text-center">
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg"
+              class="w-12 h-12 mx-auto mb-2"
+            />
+            C#
+          </div>
+          <div class="p-6 bg-white shadow rounded-lg text-center">
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg"
+              class="w-12 h-12 mx-auto mb-2"
+              alt="C++"
+            />
+            C++
+          </div>
+
+          <div class="p-6 bg-white shadow rounded-lg text-center">
+            <img
+              src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/googledrive.svg"
+              class="w-12 h-12 mx-auto mb-2"
+              alt="Google Drive"
+            />
+            Google Drive
+          </div>
+
+          <div class="p-6 bg-white shadow rounded-lg text-center">
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg"
+              class="w-12 h-12 mx-auto mb-2"
+            />
+            VB.NET
+          </div>
+
+          <!-- Design Tools -->
+          <!-- Canva -->
+          <div class="p-6 bg-white shadow rounded-lg text-center">
+            <img
+              src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/canva.svg"
+              class="w-12 h-12 mx-auto mb-2"
+              alt="Canva"
+            />
+            Canva
+          </div>
+
+          <div class="p-6 bg-white shadow rounded-lg text-center">
+            <img
+              src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"
+              class="w-12 h-12 mx-auto mb-2"
+            />
+            Python
+          </div>
+
+          <div class="p-6 bg-white shadow rounded-lg text-center">
+            <img
+              src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg"
+              class="w-12 h-12 mx-auto mb-2"
+            />
+            SQL
+          </div>
+
+          <!-- Adobe Photoshop -->
+          <div class="p-6 bg-white shadow rounded-lg text-center">
+            <img
+              src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/adobephotoshop.svg"
+              class="w-12 h-12 mx-auto mb-2"
+              alt="Adobe Photoshop"
+            />
+            Adobe Photoshop
+          </div>
+
+          <!-- Figma -->
+          <div class="p-6 bg-white shadow rounded-lg text-center">
+            <img
+              src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/figma.svg"
+              class="w-12 h-12 mx-auto mb-2"
+              alt="Figma"
+            />
+            Figma
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="py-20 bg-white">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl font-bold mb-10 text-center">Projects</h2>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Project 1 -->
+          <div
+            class="bg-gray-100 shadow rounded-lg overflow-hidden transform hover:scale-105 transition"
+          >
+            <img
+              src="csc3.jpg"
+              class="w-full h-48 object-cover"
+              alt="Walk & Wear"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">Walk & Wear</h3>
+              <p class="text-gray-600 mb-4">
+                An online apparel system that lets users browse, select, and
+                purchase clothing easily. Features include product catalogs,
+                shopping carts, secure checkout, and order tracking.
+              </p>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div
+            class="bg-gray-100 shadow rounded-lg overflow-hidden transform hover:scale-105 transition"
+          >
+            <img
+              src="csc4.jpg"
+              class="w-full h-48 object-cover"
+              alt="NC Food Canteen Inventory System"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">
+                NC Food Canteen Inventory System
+              </h3>
+              <p class="text-gray-600 mb-4">
+                A system designed to manage food canteen inventory efficiently.
+                It allows staff to track stock, manage orders, monitor sales,
+                and generate reports, streamlining the daily operations of the
+                canteen.
+              </p>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div
+            class="bg-gray-100 shadow rounded-lg overflow-hidden transform hover:scale-105 transition"
+          >
+            <img
+              src="csc5.jpg"
+              class="w-full h-48 object-cover"
+              alt="Seibo Reservation System"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">Seibo Reservation System</h3>
+              <p class="text-gray-600 mb-4">
+                A system designed to manage reservations efficiently for Seibo,
+                including scheduling and notifications.
+              </p>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div
+            class="bg-gray-100 shadow rounded-lg overflow-hidden transform hover:scale-105 transition"
+          >
+            <img
+              src="csc6.jpg"
+              class="w-full h-48 object-cover"
+              alt="QuizByte"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">QuizByte</h3>
+              <p class="text-gray-600 mb-4">
+                An interactive quiz platform that helps users practice and test
+                their knowledge in a fun, engaging way.
+              </p>
+            </div>
+          </div>
+
+          <!-- Add more projects here as needed -->
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-20 bg-gray-50">
+      <div class="max-w-4xl mx-auto px-6 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold mb-6 text-gray-800">
+          Get in Touch
+        </h2>
+        <p class="mb-8 text-gray-600 text-lg">
+          I’m always open to connect! You can reach me via email or follow me on
+          social media.
+        </p>
+
+        <!-- Email Button -->
+        <a
+          href="mailto:youremail@example.com"
+          class="inline-block bg-blue-600 text-white px-8 py-3 rounded-lg shadow-lg hover:bg-blue-700 transition mb-6"
+        >
+          Send Me an Email
+        </a>
+
+        <!-- Social Media Icons -->
+        <div class="flex justify-center gap-6 mt-6">
+          <a
+            href="https://www.facebook.com/gixnm/"
+            target="_blank"
+            class="text-blue-600 hover:text-blue-800 transition"
+          >
+            <img
+              src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg"
+              alt="Facebook"
+              class="w-8 h-8"
+            />
+          </a>
+          <a
+            href="https://www.instagram.com/gixn_d/?fbclid=IwY2xjawOEB59leHRuA2FlbQIxMABicmlkETFsajQzUGRvOTRGUDNweDBlc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHrpbppozA8OHYhtJVOpp2vPGOYYthL4myyhVm-00AG9eZTSqdAeZxJWd2Ner_aem_G9s0DX1kIo9MZU4MfWPSWA#"
+            target="_blank"
+            class="text-pink-500 hover:text-pink-700 transition"
+          >
+            <img
+              src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg"
+              alt="Instagram"
+              class="w-8 h-8"
+            />
+          </a>
+          <a
+            href="https://github.com/Hashwaltz"
+            target="_blank"
+            class="text-gray-800 hover:text-black transition"
+          >
+            <img
+              src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg"
+              alt="GitHub"
+              class="w-8 h-8"
+            />
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="text-center py-6 bg-white border-t">
+      <p>&copy; 2025 Your Name. All rights reserved.</p>
+    </footer>
+
+    <script>
+      // Select all navbar links
+      const links = document.querySelectorAll('nav a[href^="#"]');
+
+      links.forEach((link) => {
+        link.addEventListener("click", function (e) {
+          e.preventDefault();
+          const targetId = this.getAttribute("href").substring(1);
+          const targetSection = document.getElementById(targetId);
+
+          // Navbar height offset
+          const navbarHeight = document.querySelector("nav").offsetHeight;
+
+          // Scroll to target with offset
+          window.scrollTo({
+            top: targetSection.offsetTop - navbarHeight,
+            behavior: "smooth",
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
